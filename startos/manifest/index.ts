@@ -15,7 +15,7 @@ export const manifest = setupManifest({
     pretix: {
       source: {
         dockerTag:
-          'pretix/standalone:2026.10.0@sha256:72e5681ab02084cd21d812065497607467bb04207c3704c8ae731f1e0e80dbe7',
+          'pretix/standalone:2026.10.1@sha256:f897358806eb857ecaf19cc428b7533225d1d6ddb915e7bf287b4c0391bca9ad',
       },
       arch: ['x86_64'],
     },

@@ -21,7 +21,7 @@ pretix Community Edition runs ticket shops, reservations, registration, and admi
 
 ## Image and Container Runtime
 
-The package pins pretix/standalone 2026.10.0, PostgreSQL 17.12, and Redis 7.4.12. The upstream pretix image supplies nginx, Gunicorn, and Celery. Two web workers and two worker processes handle a small installation. A separate process runs the upstream periodic command every five minutes. On startup the package runs database migrations before opening the web interface.
+The package pins pretix/standalone 2026.10.1, PostgreSQL 17.12, and Redis 7.4.12. The upstream pretix image supplies nginx, Gunicorn, and Celery. Two web workers and two worker processes handle a small installation. A separate process runs the upstream periodic command every five minutes. On startup the package runs database migrations before opening the web interface.
 
 ## Volume and Data Layout
 
